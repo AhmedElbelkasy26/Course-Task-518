@@ -1,0 +1,27 @@
+﻿@model Course
+<div class="container">
+    <h2> enroll Course: @Model.Title </h2>
+    <form  method="post">
+        <input type="hidden" name="CourseID" value="@Model.Id" />
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name </label>
+            <input type="text" name="Name" placeholder="student name" class="form-control" id="Name">
+
+        </div>
+
+        <div class="mb-3">
+            <label for="Email" class="form-label">Email </label>
+            <input type="email" name="Email" placeholder="student Email" class="form-control" id="Email">
+           
+        </div>
+
+        <div class="mb-3">
+            <label for="BirthDay" class="form-label">BirthDay </label>
+            <input type="datetime-local" name="BirthDay" placeholder="student BirthDay" class="form-control" id="BirthDay">
+
+        </div>
+
+
+        <input type="submit" value=" Enroll" class="btn btn-primary" />
+    </form>
+</div>
